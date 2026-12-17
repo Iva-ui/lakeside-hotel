@@ -1,5 +1,7 @@
 Lakeside Hotel
 
+SQL code video : https://youtu.be/FgmLmVp7m_0
+
 This MySQL database was designed to support a small hotel business. It manages information for customers, rooms and bookings – plus handling payments. Prior to allowing a room to be booked, my system automatically compares proposed dates with existing bookings to ensure that no two bookings conflict. If there is a conflict then the new booking will not be accepted.
 
 Different room types (Single, Double and Suite) can be defined along with their cost per night. Customers can be added and the system identifies available rooms for specified dates. Conflicting bookings are recognised and payments are made ensuring that no duplicate payments are made for the same booking. A range of reports is provided including details of all bookings (number of nights and costs) together with statistics showing how many bookings were made for each customer. Bookings can be cancelled and refunds processed as part of the same operation – meaning that bookings are never cancelled without a corresponding refund. At the end, payment details and current customer account balances can be viewed.

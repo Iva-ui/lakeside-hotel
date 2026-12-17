@@ -18,3 +18,12 @@ In addition, the database automatically validates data. For example, it does not
 
 Student Details
 
+Student Name: Iva Kviriashvili
+
+Student ID: [GH1060255]
+
+GitHub repository link: 
+
+
+
+

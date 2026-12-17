@@ -22,7 +22,7 @@ Student Name: Iva Kviriashvili
 
 Student ID: [GH1060255]
 
-GitHub repository link: 
+GitHub repository link: https://github.com/Iva-ui/lakeside-hotel/tree/main
 
 
 
